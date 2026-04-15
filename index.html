@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Your Giga Pet</title>
+    <title>Raise an Eevee!</title>
     <meta name="description" content="A cool thing made with Glitch">
     <link id="favicon" rel="icon" href="https://glitch.com/edit/favicon-app.ico" type="image/x-icon">
     <meta charset="utf-8">
@@ -12,8 +12,8 @@
   </head>
   <body>
     <header>
-      <h1>
-        Create an Eevee!
+      <h1 style="text-align: center;">
+        Raise an Eevee!
       </h1>
     </header>
 
@@ -21,27 +21,34 @@
       <section class="pet-image-container">
          <!-- Replace pet image with your own pet image -->
         <img class="pet-image" src="">
+        <p class="message" style="text-align: center;"></p>
       </section>
       <section class="dashboard">
-       
-        <!--enter pet info name happiness starts at 0-->
-        <label for="pet_name">Your Pet's name:</label>
-        <input type="text" id="pet_name" placeholder="Enter your Pet's name!" required>
-        <!--enter pet info weight !-->
-        <label for="pet_weight">Your Pet's Weight (between 10-20 pounds!):</label>
-        <input type="number" id="pet_weight" min= 10 max= 20 required>
-        <!--choose pet gender !-->
-        <label><input type="radio" name="pet_gender" value="Male"> Male</label>
-        <label><input type="radio" name="pet_gender" value="Female"> Female</label>
+        <!--panel for pet stats-->
+        <div class="panel stats">
+          <div class="submission">
+            <!--enter pet info name happiness starts at 0-->
+            <label for="pet_name">Your Pet's name:</label>
+            <input type="text" id="pet_name" placeholder="Enter your Pet's name!" required>
+            <!--enter pet info weight !-->
+            <label for="pet_weight">Your Pet's Weight (between 10-20 pounds!):</label>
+            <input type="number" id="pet_weight" required>
+            <!--choose pet gender !-->
+            <label><input type="radio" name="pet_gender" value="Male"> Male</label>
+            <label><input type="radio" name="pet_gender" value="Female"> Female</label>
+            <input type="submit" value="Submit" class="submit-button">
+          </div>
 
-        <input type="submit" value="Submit" class="submit-button">
-
-        
-        <div>Name: <strong><span class="name"></span></strong></div>
-        <div>Weight: <strong><span class="weight"></span> pounds</strong></div>
-        <div>Happiness: <strong><span class="happiness"></span> tail wags (per min)</strong></div>
-        <div>Gender: <strong><span class="gender"></span></strong></div>
-        <div class="button-container">
+          <!--section to show information of pet-->
+          <div>Name: <strong><span class="name"></span></strong></div>
+          <div>Weight: <strong><span class="weight"></span> pounds</strong></div>
+          <div>Happiness: <strong><span class="happiness"></span> tail wags (per min)</strong></div>
+          <div>Level <strong><span class="level"></span></strong></div>
+          <div>Gender: <strong><span class="gender"></span></strong></div>
+        </div>
+        <!--panel for UI, buttons for actions-->
+        <div class="panel ui">
+          <div class="button-container">
           <button class="treat-button">
             Treat
           </button>
@@ -51,8 +58,16 @@
           <button class="exercise-button">
             Exercise
           </button>
+          <button class="battle-button">
+            Battle
+          </button>
+          <button class="stats-button">
+            Stats
+          </button>
+        </div>
         </div>
       </section>
+      
     </main>
 
     <!-- Your web-app is https, so your scripts need to be too -->
